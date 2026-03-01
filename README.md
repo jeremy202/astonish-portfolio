@@ -19,18 +19,18 @@ A cinematic, motion-driven portfolio built with Next.js 14 + Framer Motion.
 
 ## Features
 
-- 🎬 Cinematic intro loader with staggered letter reveal + progress bar
-- 🖱️ Custom cursor with lagging ring and magnetic hover distortion
-- ⚡ Canvas particle system with connection lines and mouse repulsion
-- 🔴 Hero with massive Bebas Neue display type, parallax orbs, scanline overlay
-- 🎞️ Animated red ticker marquee
-- 🃏 Project cards with per-card gradient worlds, animated shapes, scan-line sweep
-- 🔍 Filter system for work categories
-- 👥 Clients grid with hover sweep underline
-- 💜 About section with rotating conic ring, concentric pulse rings
-- 🔲 Services cards with expand-on-hover reveal
-- 📩 Contact form with success state animation
-- 🦶 Footer with oversized ghost typography
+- Cinematic intro loader with staggered letter reveal + progress bar
+- Custom cursor with lagging ring and magnetic hover distortion
+- Canvas particle system with connection lines and mouse repulsion
+- Hero with massive Bebas Neue display type, parallax orbs, scanline overlay
+- Animated red ticker marquee
+- Project cards with per-card gradient worlds, animated shapes, scan-line sweep
+- Filter system for work categories
+- Clients grid with hover sweep underline
+- About section with rotating conic ring, concentric pulse rings
+- Services cards with expand-on-hover reveal
+- Contact form with success state animation
+- Footer with oversized ghost typography
 
 ---
 
